@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AR Placement</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { margin: 0; overflow: hidden; font-family: sans-serif; }
+    canvas { display: block; }
+
+    #ui {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      background: rgba(0,0,0,0.6);
+      padding: 10px;
+      border-radius: 6px;
+      z-index: 10;
+      color: white;
+    }
+
+    input, button {
+      display: block;
+      margin-bottom: 6px;
+      width: 180px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="ui">
+    <input type="file" id="imageInput" accept="image/*" />
+    <input type="text" id="textInput" placeholder="Enter text" />
+    <button id="save">Save</button>
+    <button id="start-ar">Start AR</button>
+  </div>
+
+  <div id="text"></div>
+
+  <script type="module" src="src/main.js"></script>
+
+</body>
+</html>
