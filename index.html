@@ -1,43 +1,54 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>AR Placement</title>
+  <title>Create AR Experience</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
-    body { margin: 0; overflow: hidden; font-family: sans-serif; }
-    canvas { display: block; }
-
-    #ui {
-      position: fixed;
-      top: 10px;
-      left: 10px;
-      background: rgba(0,0,0,0.6);
-      padding: 10px;
-      border-radius: 6px;
-      z-index: 10;
+    body {
+      font-family: sans-serif;
+      background: #111;
       color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 8px;
+      width: 300px;
     }
 
     input, button {
+      width: 100%;
+      margin: 8px 0;
+      padding: 8px;
+    }
+
+    a {
+      color: #00eaff;
+      word-break: break-all;
       display: block;
-      margin-bottom: 6px;
-      width: 180px;
+      margin-top: 10px;
     }
   </style>
 </head>
 
 <body>
 
-  <div id="ui">
+  <div class="card">
+    <h3>Create AR Experience</h3>
+
     <input type="file" id="imageInput" accept="image/*" />
     <input type="text" id="textInput" placeholder="Enter text" />
-    <button id="save">Save</button>
-    <button id="start-ar">Start AR</button>
+
+    <button id="save">Generate AR Link</button>
+
+    <a id="arLink" href="#" target="_blank" style="display:none;"></a>
   </div>
 
-  <div id="text"></div>
-
-  <script type="module" src="src/main.js"></script>
-
+  <script src="src/main.js"></script>
 </body>
 </html>
